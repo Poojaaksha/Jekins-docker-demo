@@ -12,7 +12,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_USERNAME/jenkins-docker-cicd.git'
+                    url: 'https://github.com/Poojaaksha/Jekins-docker-demo.git'
             }
         }
 
